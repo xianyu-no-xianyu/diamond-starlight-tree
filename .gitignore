@@ -1,0 +1,11 @@
+# 避免把个人照片误提交到开源仓库
+photos/*
+!photos/manifest.json
+!photos/把你的照片拖进这里.txt
+
+.DS_Store
+Thumbs.db
+*.bak-*
+
+# 完整字体备份（网页只用裁剪后的 MaShanZheng.woff2）
+assets/fonts/MaShanZheng-full.woff2
